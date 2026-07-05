@@ -23,3 +23,6 @@ __pycache__/
 .env.local
 
 txt.txt
+
+# Analytics cache
+analytics/data/
