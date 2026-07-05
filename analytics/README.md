@@ -44,9 +44,11 @@ To run a Jupyter Notebook inside your virtual environment using VS Code, you nee
 After running the notebook, you will find the following structure in your MotherDuck account:
 
 - **Database**: `analytics_db`
-  - **Schema**: `staging`
+  - **Schema**: `raw`
     - `raw_customers`: Raw customer dataset (including raw `age` column with null values).
     - `raw_transactions`: Raw transaction dataset.
-  - **Schema**: `analytics`
+  - **Schema**: `staging`
+    - `cleaned_customers`: Cleaned customer dataset with imputed age values.
+  - **Schema**: `main`
     - `category_sales_metrics`: Total revenue, order count, and average order value per product category.
     - `customer_segmentation_metrics`: Segment metrics representing customer counts and average lifetime values by region and age range.

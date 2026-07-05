@@ -1,0 +1,101 @@
+customer_id,name,age,region,signup_date
+CUST_001,Customer_1,58,North America,2025-01-13
+CUST_002,Customer_2,65,Asia-Pacific,2025-05-06
+CUST_003,Customer_3,32,Europe,2025-02-22
+CUST_004,Customer_4,61,North America,2025-10-30
+CUST_005,Customer_5,45,North America,2025-01-16
+CUST_006,Customer_6,23,Europe,2025-04-30
+CUST_007,Customer_7,50,North America,2025-10-15
+CUST_008,Customer_8,30,Latin America,2025-04-23
+CUST_009,Customer_9,46,Asia-Pacific,2025-01-04
+CUST_010,Customer_10,,Europe,2025-12-24
+CUST_011,Customer_11,45,Asia-Pacific,2025-05-23
+CUST_012,Customer_12,27,Europe,2025-06-22
+CUST_013,Customer_13,24,North America,2025-07-14
+CUST_014,Customer_14,24,Asia-Pacific,2025-06-26
+CUST_015,Customer_15,56,Asia-Pacific,2025-01-23
+CUST_016,Customer_16,64,Latin America,2025-10-02
+CUST_017,Customer_17,25,Latin America,2025-02-10
+CUST_018,Customer_18,53,Asia-Pacific,2025-11-18
+CUST_019,Customer_19,57,Asia-Pacific,2025-10-23
+CUST_020,Customer_20,,North America,2025-01-24
+CUST_021,Customer_21,60,Europe,2025-05-29
+CUST_022,Customer_22,23,Europe,2025-02-21
+CUST_023,Customer_23,42,Asia-Pacific,2025-08-21
+CUST_024,Customer_24,58,Asia-Pacific,2025-03-25
+CUST_025,Customer_25,41,Asia-Pacific,2025-04-18
+CUST_026,Customer_26,60,Asia-Pacific,2025-12-26
+CUST_027,Customer_27,61,North America,2025-11-08
+CUST_028,Customer_28,58,Europe,2025-10-01
+CUST_029,Customer_29,64,Europe,2025-03-25
+CUST_030,Customer_30,,Latin America,2025-05-19
+CUST_031,Customer_31,58,Europe,2025-12-17
+CUST_032,Customer_32,38,North America,2025-04-28
+CUST_033,Customer_33,70,North America,2025-06-11
+CUST_034,Customer_34,43,Asia-Pacific,2025-02-03
+CUST_035,Customer_35,31,Asia-Pacific,2025-04-19
+CUST_036,Customer_36,59,Latin America,2025-07-22
+CUST_037,Customer_37,59,Latin America,2025-03-15
+CUST_038,Customer_38,34,Europe,2025-05-07
+CUST_039,Customer_39,65,Asia-Pacific,2025-10-27
+CUST_040,Customer_40,,Latin America,2025-07-05
+CUST_041,Customer_41,32,Europe,2025-09-18
+CUST_042,Customer_42,49,North America,2025-01-25
+CUST_043,Customer_43,25,Europe,2025-11-18
+CUST_044,Customer_44,28,Latin America,2025-11-02
+CUST_045,Customer_45,22,Latin America,2025-07-15
+CUST_046,Customer_46,56,Latin America,2025-09-28
+CUST_047,Customer_47,34,North America,2025-12-15
+CUST_048,Customer_48,64,North America,2025-12-16
+CUST_049,Customer_49,52,Asia-Pacific,2025-11-25
+CUST_050,Customer_50,,North America,2025-05-31
+CUST_051,Customer_51,45,Europe,2025-08-21
+CUST_052,Customer_52,18,Asia-Pacific,2025-09-14
+CUST_053,Customer_53,66,Europe,2025-09-17
+CUST_054,Customer_54,24,Asia-Pacific,2025-11-24
+CUST_055,Customer_55,50,Europe,2025-03-20
+CUST_056,Customer_56,41,Europe,2025-10-04
+CUST_057,Customer_57,67,North America,2025-11-03
+CUST_058,Customer_58,38,Latin America,2025-01-10
+CUST_059,Customer_59,25,Asia-Pacific,2025-06-07
+CUST_060,Customer_60,,North America,2025-05-04
+CUST_061,Customer_61,54,North America,2025-02-13
+CUST_062,Customer_62,64,Latin America,2025-02-05
+CUST_063,Customer_63,66,Europe,2025-03-07
+CUST_064,Customer_64,60,Latin America,2025-10-09
+CUST_065,Customer_65,28,Asia-Pacific,2025-09-28
+CUST_066,Customer_66,56,Latin America,2025-04-19
+CUST_067,Customer_67,52,Europe,2026-01-01
+CUST_068,Customer_68,37,Latin America,2025-12-10
+CUST_069,Customer_69,59,Asia-Pacific,2025-08-13
+CUST_070,Customer_70,,Latin America,2025-03-03
+CUST_071,Customer_71,33,Europe,2025-02-02
+CUST_072,Customer_72,39,North America,2025-10-29
+CUST_073,Customer_73,53,Europe,2025-10-29
+CUST_074,Customer_74,32,North America,2025-02-06
+CUST_075,Customer_75,63,North America,2025-04-28
+CUST_076,Customer_76,22,North America,2025-06-19
+CUST_077,Customer_77,22,Europe,2025-05-23
+CUST_078,Customer_78,60,Latin America,2025-04-20
+CUST_079,Customer_79,52,Europe,2025-10-20
+CUST_080,Customer_80,,Latin America,2025-05-05
+CUST_081,Customer_81,68,Latin America,2025-07-28
+CUST_082,Customer_82,30,North America,2025-02-19
+CUST_083,Customer_83,60,Latin America,2025-07-01
+CUST_084,Customer_84,45,Latin America,2025-08-28
+CUST_085,Customer_85,64,North America,2025-12-11
+CUST_086,Customer_86,59,North America,2025-02-01
+CUST_087,Customer_87,43,Asia-Pacific,2025-02-25
+CUST_088,Customer_88,33,Europe,2025-04-08
+CUST_089,Customer_89,52,Latin America,2025-03-13
+CUST_090,Customer_90,,Europe,2025-05-23
+CUST_091,Customer_91,47,Europe,2025-02-08
+CUST_092,Customer_92,46,North America,2025-01-26
+CUST_093,Customer_93,59,North America,2025-02-17
+CUST_094,Customer_94,66,Europe,2025-03-27
+CUST_095,Customer_95,44,Latin America,2025-09-04
+CUST_096,Customer_96,31,Latin America,2025-01-31
+CUST_097,Customer_97,28,Latin America,2025-01-02
+CUST_098,Customer_98,42,Asia-Pacific,2025-08-21
+CUST_099,Customer_99,36,Latin America,2025-12-23
+CUST_100,Customer_100,,Latin America,2025-03-21
